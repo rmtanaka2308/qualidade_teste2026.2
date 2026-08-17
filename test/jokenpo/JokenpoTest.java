@@ -47,6 +47,11 @@ public class JokenpoTest {
 
 	@Test
 	public void EntradaInvalidaTest(){
-
+		int j1 = -2;
+		String j2 = "5";
+		int res = main.jogar(j1,j2);
+		assertEquals(-1, res);
 	}
+
+	
 }
